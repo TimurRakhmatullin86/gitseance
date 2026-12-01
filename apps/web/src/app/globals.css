@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-card: #1a1a2e;
+  --text-primary: #e0e0e0;
+  --text-secondary: #8888aa;
+  --accent-green: #4ade80;
+  --accent-purple: #a78bfa;
+  --accent-amber: #fbbf24;
+  --glow-green: rgba(74, 222, 128, 0.3);
+  --glow-purple: rgba(167, 139, 250, 0.3);
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Courier New", monospace;
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+  73% { opacity: 0.95; }
+  91% { opacity: 0.85; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.candle-high { animation: flicker 2s ease-in-out infinite; }
+.candle-medium { animation: flicker 1.5s ease-in-out infinite; opacity: 0.7; }
+.candle-low { animation: flicker 1s ease-in-out infinite; opacity: 0.4; }
+.candle-silent { opacity: 0.1; }
+.ghost-float { animation: float 4s ease-in-out infinite; }

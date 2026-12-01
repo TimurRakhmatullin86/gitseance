@@ -1,0 +1,1699 @@
+{
+  "name": "kteam",
+  "ghosts": [
+    {
+      "name": "Artiom",
+      "email": "kuchuk.artiom@gmail.com",
+      "commitCount": 64,
+      "firstCommit": "2021-05-31T22:20:20+02:00",
+      "lastCommit": "2022-08-10T22:36:27+02:00",
+      "topFiles": [
+        "cheatsheets/scripts/mysql/export_import_mysql.py",
+        "aws/production/stockmarket/stockupdate.py",
+        "aws/production/stockmarket/covid_jhu.py",
+        "aws/production/stockmarket/requirements.txt",
+        "aws/production/stockmarket/tools/sql_tools.py",
+        "aws/production/stockmarket/job_webull_positions_update.py",
+        "cheatsheets/scripts/jobs/qs/twilio_register.py",
+        "aws/production/stockmarket/var.py",
+        "aws/production/stockmarket/us_economy/use_db_update.py",
+        "aws/production/stockmarket/us_economy/provider_fred.py"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 32,
+        "vocabRichness": 0.56,
+        "topPhrases": [
+          "update the name",
+          "the name of",
+          "name of the",
+          "of the mysql",
+          "the mysql backup",
+          "mysql backup path",
+          "merge branch 'main'",
+          "branch 'main' of",
+          "'main' of https://github.com/kuchuksv/kteam",
+          "of https://github.com/kuchuksv/kteam into"
+        ],
+        "fileExtensions": [
+          ".py",
+          ".txt => git multi repo ssh.md}",
+          ".txt => ssh.md}",
+          ".02.11 Disney/task.txt",
+          ".01.22_two_tasks/question1.py",
+          ".01.22_two_tasks/question2.py",
+          ".razor",
+          ".cs",
+          ".csproj",
+          ".cshtml",
+          ".cshtml.cs",
+          ".json",
+          ".razor.css",
+          ".Development.json",
+          ".0/Dapper.Contrib.dll",
+          ".0/Dapper.SimpleCRUD.dll",
+          ".0/Dapper.dll",
+          ".0/Devero.BusinessLogic.dll",
+          ".0/Devero.BusinessLogic.pdb",
+          ".0/Devero.StaticWebAssets.xml"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "stanislav.kuchuk",
+      "email": "kuchuklink@gmail.com",
+      "commitCount": 22,
+      "firstCommit": "2021-06-28T02:11:51-07:00",
+      "lastCommit": "2022-10-14T01:36:30-07:00",
+      "topFiles": [
+        "aws/production/stockmarket/stocks/stocks.txt",
+        "cheatsheets/pgrep kill.txt",
+        "cheatsheets/mysql.txt",
+        "org1.py",
+        "cheatsheets/windows wsl linux.txt",
+        "cheatsheets/scripts/ssh-config/wdsshsetup",
+        "cheatsheets/scripts/jobs/qs/twilio_register.py",
+        "cheatsheets/scripts/get_ecs_service_version.py",
+        "cheatsheets/scripts/get_ecs_complare_2_envs.py",
+        "cheatsheets/openconnect.txt"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 32,
+        "vocabRichness": 0.39,
+        "topPhrases": [
+          "merge branch 'main'",
+          "branch 'main' of",
+          "'main' of github.com.kt:kuchuksv/kteam",
+          "of github.com.kt:kuchuksv/kteam into",
+          "github.com.kt:kuchuksv/kteam into main",
+          "qs cache cleaner",
+          "added disney cs",
+          "disney cs code",
+          "fixed kill -9",
+          "kill -9 coomand"
+        ],
+        "fileExtensions": [
+          ".editorconfig",
+          ".env",
+          ".gitignore",
+          ".scripts/model_gen.lst",
+          ".scripts/model_gen.py",
+          ".scripts/model_gen.sh",
+          ".py",
+          ".md",
+          ".txt",
+          ".01.22_two_tasks/{question1.py => LuckyNumber.py}",
+          ".cs",
+          ".02.11 Disney/task.txt => videos watched - Disney/videos watched - Disney.txt}",
+          ".02.11 - Disney - most watched videos.txt",
+          ".02.11 - count top N words in text.txt",
+          ".BusinessLogic/Features/Users/GetRolesQuery.cs",
+          ".BusinessLogic/Features/Users/GetUsersQuery.cs",
+          ".BusinessLogic/Features/Users/InsertRoleCommand.cs",
+          ".BusinessLogic/Features/Users/UpdateRoleCommand.cs",
+          ".BusinessLogic/Models/TargetUser.cs",
+          ".BusinessLogic/Models/UserRole.cs"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "Stanislav Kuchuk",
+      "email": "stanislav.kuchuk@fox.com",
+      "commitCount": 22,
+      "firstCommit": "2021-03-29T22:58:44-07:00",
+      "lastCommit": "2021-06-25T19:23:50-07:00",
+      "topFiles": [
+        "aws/production/infra/env2/install/install.sh",
+        "aws/production/infra/env2/ec2.tf",
+        "stockmarket/stocks.txt",
+        "aws/production/infra/network/network.tf",
+        "uPhase/course/advanced/ecs/troubleshooting/ecs-troublshooting.txt",
+        "stockmarket/temp.py",
+        "stockmarket/stockparse_sql_qa.py",
+        "stockmarket/stockparse_sql.py",
+        "stockmarket/stockparse_qa.py",
+        "stockmarket/stockparse.py"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 31,
+        "vocabRichness": 0.5,
+        "topPhrases": [
+          "merge branch 'main'",
+          "branch 'main' of",
+          "'main' of github.com.kt:kuchuksv/kteam",
+          "of github.com.kt:kuchuksv/kteam into",
+          "github.com.kt:kuchuksv/kteam into main",
+          "fixed python code",
+          "stocks file +",
+          "file + sql",
+          "+ sql save",
+          "added new cheatsheets"
+        ],
+        "fileExtensions": [
+          ".sh",
+          ".txt",
+          ".md => ssh.txt}",
+          ".md",
+          ".py",
+          ".tf",
+          ".cpython-39.pyc",
+          ".py => basic/get_data_excel.py}",
+          ".py => basic/get_intraday_demo.py}",
+          ".py => basic/read_file_stocks.py}",
+          ".py => poc/stockupdate no intraday.py}",
+          ".py => stockupdate.py}",
+          ".png",
+          ".yml",
+          ".MD",
+          ".yaml"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "kuchuksv",
+      "email": "57377467+kuchuksv@users.noreply.github.com",
+      "commitCount": 19,
+      "firstCommit": "2020-10-22T00:51:31-07:00",
+      "lastCommit": "2020-12-27T21:58:35-08:00",
+      "topFiles": [
+        "uPhase/course/basic/naming_standards/README.md",
+        "KP/PowerShell/MailReportsForwarding/PROD/New folder/ExecutionUpdate_1.0.ps1",
+        "KP/PowerShell/MailReportsForwarding/PROD/LOB_1.1.ps1",
+        "KP/PowerShell/MailReportsForwarding/PROD/EMPI_1.0.ps1",
+        "KP/PowerShell/BotMonitoring/AutomateC1.5-FindTerminatedClasses.ps1",
+        "KP/PowerShell/BotMonitoring/AutomateC1.5-FindTerminated.ps1",
+        "KP/PowerShell/BotMonitoring/AutomateC1.3.ps1",
+        "uPhase/course/advanced/terraform/EKS/standard/eks/kubeconfig_eks-rnd-usw1-0",
+        "uPhase/course/advanced/terraform/EKS/standard/eks/.terraform.lock.hcl",
+        "README.md"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 30,
+        "vocabRichness": 0.65,
+        "topPhrases": [
+          "merge branch 'main'",
+          "branch 'main' of",
+          "'main' of https://github.com/kuchuksv/kteam",
+          "of https://github.com/kuchuksv/kteam into",
+          "https://github.com/kuchuksv/kteam into main",
+          "fixed: release com",
+          "release com outlook",
+          "com outlook object",
+          "added linqpadmterm +monitorbots",
+          "linqpadmterm +monitorbots 1.7"
+        ],
+        "fileExtensions": [
+          ".md",
+          ".terraform.lock.hcl",
+          ".1.ps1",
+          ".2fixed.ps1 => ExecutionUpdate_1.2.ps1}",
+          ".Crypto.dll",
+          ".linq",
+          ".log",
+          ".SharpZipLib.dll",
+          ".Win32.SystemEvents.dll",
+          ".OOXML.dll",
+          ".OpenXml4Net.dll",
+          ".OpenXmlFormats.dll",
+          ".dll",
+          ".txt",
+          ".Configuration.ConfigurationManager.dll",
+          ".Data.SqlClient.dll",
+          ".Data.dll",
+          ".Drawing.Common.dll",
+          ".Security.Cryptography.ProtectedData.dll",
+          ".Security.Permissions.dll"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "TimurRakhmatullin",
+      "email": "timur.rakhmatullin@mytona.com",
+      "commitCount": 16,
+      "firstCommit": "2026-01-09T11:00:00-08:00",
+      "lastCommit": "2026-05-08T17:30:00-07:00",
+      "topFiles": [
+        "services/payment-gateway-java/payment-service/pom.xml",
+        "services/passport-service/src/test/java/com/kuchuksv/passport/service/PassportServiceTest.java",
+        "services/passport-service/src/main/resources/db/changelog/v1.0.0_initial_schema.xml",
+        "services/passport-service/docker/docker-compose.yml",
+        "services/payment-gateway-java/payment-service/src/main/resources/db/changelog/db.changelog-master.yaml",
+        "services/payment-gateway-java/payment-service/src/main/resources/db/changelog/001-initial-schema.xml",
+        "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/repository/PaymentRepository.java",
+        "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/repository/MerchantRepository.java",
+        "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/mapper/PaymentMapper.java",
+        "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/exception/GlobalExceptionHandler.java"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 92,
+        "vocabRichness": 0.48,
+        "topPhrases": [
+          "feat: week 2",
+          "feat: week 1",
+          "week 1 feb",
+          "1 feb -",
+          "feat: week 4",
+          "week 4 jan",
+          "4 jan -",
+          "week 3 -",
+          "week 2 may",
+          "2 may -"
+        ],
+        "fileExtensions": [
+          ".java",
+          ".yml",
+          ".xml",
+          ".0.0_initial_schema.xml",
+          ".yaml",
+          ".changelog-master.yaml",
+          ".md"
+        ],
+        "style": "moderate"
+      }
+    },
+    {
+      "name": "Art",
+      "email": "mail",
+      "commitCount": 12,
+      "firstCommit": "2021-03-10T01:31:04+03:00",
+      "lastCommit": "2021-07-07T03:03:02+03:00",
+      "topFiles": [
+        "aws/production/stockmarket/stocks/stocks.txt",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/vpc+ec2+gw module/variables.tf",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/vpc+ec2+gw module/main.tf",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/modules/vpc/variables.tf",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/modules/vpc/output.tf",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/modules/vpc/main.tf",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/modules/rds/variables.tf",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/modules/rds/main.tf",
+        "uPhase/course/advanced/terraform/vpc+ec2+rds - modules/vpc+ec2+rds - modules/modules/ec2/variables.tf",
+        "uPhase/course/advanced/k8s/deployments/jenkins/README.MD"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 25,
+        "vocabRichness": 0.83,
+        "topPhrases": [
+          "added tte in",
+          "tte in stock.txt",
+          "added var.py with",
+          "var.py with variables",
+          "added stocks into",
+          "stocks into ark.txt",
+          "into ark.txt and",
+          "ark.txt and buffet.txt",
+          "added cheatsheet python.md",
+          "added vpc+ec2+rds project"
+        ],
+        "fileExtensions": [
+          ".txt",
+          ".cpython-39.pyc",
+          ".py",
+          ".md",
+          ".tf",
+          ".MD",
+          ".sh",
+          ".yaml"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "stanilsav.kuchuk",
+      "email": "kuchuk.sv@gmail.com",
+      "commitCount": 11,
+      "firstCommit": "2020-11-28T21:03:15-08:00",
+      "lastCommit": "2021-08-05T21:25:39-07:00",
+      "topFiles": [
+        ".gitignore",
+        "uPhase/course/advanced/terraform/EKS/standard/vpc/variables.tf",
+        "uPhase/course/advanced/terraform/EKS/standard/vpc/terraform.tfvars",
+        "uPhase/course/advanced/terraform/EKS/standard/vpc/main.tf",
+        "uPhase/course/advanced/terraform/EKS/standard/eks/main.tf",
+        "uPhase/course/advanced/terraform/EKS/standard/eks/README.md",
+        "uPhase/course/advanced/k8s/deployments/flaskapp/deployment.yaml",
+        "uPhase/course/advanced/k8s/deployments/echoapp/deployment.yaml",
+        "uPhase/course/advanced/k8s/deployments/dotnet/README.md",
+        "uPhase/course/basic/naming_standards/README.md"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 25,
+        "vocabRichness": 0.9,
+        "topPhrases": [
+          "added first version",
+          "first version db",
+          "version db migration",
+          "db migration script",
+          "fixed date parsing",
+          "added: deployment, readme",
+          "updated: all files",
+          "added: echoapp, flaskapp,",
+          "echoapp, flaskapp, flaskapp-https",
+          "fix: git files"
+        ],
+        "fileExtensions": [
+          ".json_template",
+          ".py",
+          ".md",
+          ".txt",
+          ".gitignore",
+          ".yaml",
+          ".tf",
+          ".tfvars",
+          ".terraform.lock.hcl",
+          ".sh",
+          ".0.ps1"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "Artiom K",
+      "email": "inormis@users.noreply.github.com",
+      "commitCount": 10,
+      "firstCommit": "2021-06-08T11:16:33+02:00",
+      "lastCommit": "2022-02-17T02:23:34+01:00",
+      "topFiles": [
+        "cheatsheets/windows wsl linux.txt",
+        "cheatsheets/ssh.md",
+        "interview_tasks/{2022.02.17 - Helex => 2022.02.17 - Helex.py}",
+        "interview_tasks/2022.02.17 - Helex",
+        "interview_tasks/2022.02.11 - count top N words in text.txt",
+        "interview_tasks/2022.02.11 - Disney - most watched videos.txt",
+        "cheatsheets/wsl_instructions.md",
+        "cheatsheets/ssh.txt",
+        "cheatsheets/excel/requirements.txt",
+        "cheatsheets/excel/compare_load_prod.py"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 34,
+        "vocabRichness": 0.82,
+        "topPhrases": [
+          "create 2022.02.11 -",
+          "fixed the bug",
+          "2022.02.11 - disney",
+          "- disney -",
+          "disney - most",
+          "- most watched",
+          "most watched videos.txt",
+          "2022.02.11 - count",
+          "- count top",
+          "count top n"
+        ],
+        "fileExtensions": [
+          ".02.17 - Helex => 2022.02.17 - Helex.py}",
+          ".02.17 - Helex",
+          ".02.11 - Disney - most watched videos.txt",
+          ".02.11 - count top N words in text.txt",
+          ".txt",
+          ".gitignore",
+          ".py",
+          ".json",
+          ".md"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "Arthur Mants",
+      "email": "2king.arthur1@gmail.com",
+      "commitCount": 4,
+      "firstCommit": "2020-11-29T07:48:30+03:00",
+      "lastCommit": "2021-07-16T02:21:30+03:00",
+      "topFiles": [
+        "aws/production/stockmarket/stockupdate.py",
+        "aws/production/stockmarket/stocks/stocks.txt",
+        "aws/production/stockmarket/stocks/oleinik.txt",
+        "aws/production/stockmarket/stocks/kira.txt",
+        "aws/production/stockmarket/stocks/dalio.txt",
+        "KP/PowerShell/BotMonitoring/AutomateC1.0.ps1"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 32,
+        "vocabRichness": 0.78,
+        "topPhrases": [
+          "added top-50 stock",
+          "top-50 stock into",
+          "stock into dalio.txt",
+          "added some stocks",
+          "added skipping wrong",
+          "skipping wrong stocks",
+          "wrong stocks into",
+          "stocks into getoverview",
+          "into getoverview and",
+          "getoverview and getearnings"
+        ],
+        "fileExtensions": [
+          ".txt",
+          ".py",
+          ".0.ps1"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "Artiom Kuciuk",
+      "email": "akuciuk@greentube.com",
+      "commitCount": 4,
+      "firstCommit": "2021-08-06T16:37:44+02:00",
+      "lastCommit": "2021-08-25T11:36:27+02:00",
+      "topFiles": [
+        "cheatsheets/scripts/twilio/twilio.py",
+        "cheatsheets/scripts/mysql/export_import_mysql.py",
+        "Interviews/2021.08.25 - IpaAddressAndLog/sample_log.txt",
+        "Interviews/2021.08.25 - IpaAddressAndLog/log_analyse.py",
+        "Interviews/2021.08.25 - IpaAddressAndLog/iptask.py"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 26,
+        "vocabRichness": 0.93,
+        "topPhrases": [
+          "log file analyse",
+          "interview - iptask",
+          "twilio register callbacks",
+          "export_import_mysql.py - supported",
+          "- supported cli",
+          "supported cli args"
+        ],
+        "fileExtensions": [
+          ".08.25 - IpaAddressAndLog/log_analyse.py",
+          ".08.25 - IpaAddressAndLog/sample_log.txt",
+          ".08.25 - IpaAddressAndLog/iptask.py",
+          ".py"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "Art",
+      "email": "",
+      "commitCount": 3,
+      "firstCommit": "2021-09-02T23:13:44+03:00",
+      "lastCommit": "2021-09-10T05:24:28+03:00",
+      "topFiles": [
+        "cheatsheets/rundeck ssh",
+        "cheatsheets/rundeck e-mail notification.txt",
+        "cheatsheets/deploy rundeck",
+        "aws/production/stockmarket/tools/__pycache__/sql_tools.cpython-38.pyc",
+        "aws/production/stockmarket/tools/__pycache__/sentry.cpython-38.pyc",
+        "aws/production/stockmarket/tools/__pycache__/alphavantage.cpython-38.pyc",
+        "aws/production/stockmarket/tools/__pycache__/__init__.cpython-38.pyc",
+        "aws/production/stockmarket/__pycache__/stocklist.cpython-38.pyc"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 31,
+        "vocabRichness": 0.67,
+        "topPhrases": [
+          "added rundeck ssh",
+          "rundeck ssh cheatsheet",
+          "added rundeck cheatsheet",
+          "add rundeck e-mail",
+          "rundeck e-mail notification",
+          "e-mail notification cheatsheet"
+        ],
+        "fileExtensions": [
+          ".cpython-38.pyc",
+          ".txt"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "stanislav.kuchuk",
+      "email": "skuch@dolbyio.com",
+      "commitCount": 2,
+      "firstCommit": "2020-12-17T16:31:05-08:00",
+      "lastCommit": "2020-12-17T16:31:34-08:00",
+      "topFiles": [
+        "uPhase/course/advanced/k8s/deployments/wordpress/wordpress-deployment.yaml",
+        "uPhase/course/advanced/k8s/deployments/wordpress/mysql-deployment.yaml",
+        "uPhase/course/advanced/k8s/deployments/wordpress/kustomization.yaml",
+        "DB/terraform/troubleshooting/kubernetes/services/netools.yaml",
+        "DB/terraform/troubleshooting/kubernetes/services/keycloak.yaml",
+        "DB/terraform/troubleshooting/kubernetes/services/dnsutils.yaml",
+        "DB/terraform/troubleshooting/kubernetes/kubectl commands.txt"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 42,
+        "vocabRichness": 1,
+        "topPhrases": [
+          "merge branch 'main'",
+          "branch 'main' of",
+          "'main' of github.com:kuchuksv/kteam",
+          "of github.com:kuchuksv/kteam into",
+          "github.com:kuchuksv/kteam into main",
+          "added: k8s troubleshooting"
+        ],
+        "fileExtensions": [
+          ".txt",
+          ".yaml"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "user",
+      "email": "none",
+      "commitCount": 1,
+      "firstCommit": "2021-10-01T05:47:11+03:00",
+      "lastCommit": "2021-10-01T05:47:11+03:00",
+      "topFiles": [
+        "cheatsheets/rundeck e-mail notification.txt"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 28,
+        "vocabRichness": 1,
+        "topPhrases": [
+          "added rundeck's notification"
+        ],
+        "fileExtensions": [
+          ".txt"
+        ],
+        "style": "concise"
+      }
+    },
+    {
+      "name": "root",
+      "email": "root@EC2AMAZ-EG2349J.localdomain",
+      "commitCount": 1,
+      "firstCommit": "2021-06-05T08:07:30+00:00",
+      "lastCommit": "2021-06-05T08:07:30+00:00",
+      "topFiles": [
+        "production/stock/aws/env1/main.tf"
+      ],
+      "voiceCard": {
+        "avgMessageLength": 25,
+        "vocabRichness": 1,
+        "topPhrases": [
+          "stock env1 terraform",
+          "env1 terraform file"
+        ],
+        "fileExtensions": [
+          ".tf"
+        ],
+        "style": "concise"
+      }
+    }
+  ],
+  "cursedFiles": [
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/security/jwt/TokenProvider.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-08T17:30:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/config/security/SecurityConfig.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-08T15:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/security/jwt/JwtAuthenticationFilter.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-08T15:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/security/ratelimit/RateLimitInterceptor.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-08T15:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/blockchain/BlockchainService.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-01T16:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/blockchain/merkle/MerkleTreeEngine.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-01T16:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/event/PassportEvent.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-01T16:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/event/projection/EventProjectionEngine.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-01T16:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/event/snapshot/PassportSnapshot.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-01T16:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/event/snapshot/SnapshotService.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-01T16:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/infrastructure/messaging/PassportEventListener.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-05-01T16:00:00-07:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/client/kyc/KycClient.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-13T16:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/dto/request/PassportCreateRequest.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-13T16:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/specification/PassportSpecification.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-13T16:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/test/java/com/kuchuksv/passport/integration/PassportFullFlowIntegrationTest.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-13T16:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/api/PassportApi.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-13T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/controller/PassportController.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-13T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/test/java/com/kuchuksv/passport/integration/PassportIntegrationTest.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-13T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/docker/docker-compose.yml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-06T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/dto/PassportRequestDto.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-06T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/service/PassportService.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-06T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/service/impl/PassportServiceImpl.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-06T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/resources/db/changelog/v1_initial_schema.xml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-06T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/test/java/com/kuchuksv/passport/service/PassportServiceTest.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-02-06T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/domain/Passport.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-30T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/domain/PassportStatus.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-30T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/domain/audit/UserAudit.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-30T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/java/com/kuchuksv/passport/repository/PassportRepository.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-30T11:00:00-08:00"
+    },
+    {
+      "path": "services/passport-service/src/main/resources/db/changelog/v1.0.0_initial_schema.xml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-30T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/docs/api/OPENAPI_SPEC.yaml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T23:24:37-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/api-gateway/pom.xml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/api-gateway/src/main/java/com/kuchuksv/payment/gateway/filter/LoggingGlobalFilter.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/api-gateway/src/main/resources/application.yml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/pom.xml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/controller/PaymentController.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/dto/request/PaymentCreateRequest.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/exception/GlobalExceptionHandler.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/mapper/PaymentMapper.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-23T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/config/JpaAuditConfig.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/domain/Merchant.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/domain/Payment.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/domain/PaymentStatus.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/domain/base/AbstractAuditableEntity.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/domain/enums/Currency.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/domain/enums/TransactionType.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/repository/MerchantRepository.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/java/com/kuchuksv/payment/repository/PaymentRepository.java",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/resources/db/changelog/001-initial-schema.xml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/payment-service/src/main/resources/db/changelog/db.changelog-master.yaml",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-16T11:00:00-08:00"
+    },
+    {
+      "path": "services/payment-gateway-java/README.md",
+      "ghostAuthors": [
+        "timur.rakhmatullin@mytona.com"
+      ],
+      "lastTouched": "2026-01-09T11:00:00-08:00"
+    }
+  ],
+  "totalCommits": 191,
+  "totalAuthors": 14,
+  "commits": {
+    "kuchuk.artiom@gmail.com": [
+      {
+        "sha": "c693d7f8a0b2fd0b6807d98aa77f83f3d4ae8933",
+        "message": "Zoom Integration script",
+        "date": "2022-08-10T22:36:27+02:00"
+      },
+      {
+        "sha": "590182e060b00cd5449b504be726263da02b84d6",
+        "message": "Download Fred data",
+        "date": "2022-02-15T21:55:45+01:00"
+      },
+      {
+        "sha": "f47429ed6a68c97e8b6be750b059489b411b94d5",
+        "message": "Disney task",
+        "date": "2022-02-12T01:05:35+01:00"
+      },
+      {
+        "sha": "6dc0840bc1cdb631b9c8361382b15375f722fcf0",
+        "message": "Two interview tasks",
+        "date": "2022-01-22T22:41:08+01:00"
+      },
+      {
+        "sha": "8e20a754cc498ae4976d2ed120a99cbec96d32f6",
+        "message": "let pass symbols",
+        "date": "2021-12-15T22:53:22+01:00"
+      },
+      {
+        "sha": "ea4e0e000b8b083e39f3ceb8b9daf034b5eb575f",
+        "message": "let pass symbols",
+        "date": "2021-12-15T22:50:11+01:00"
+      },
+      {
+        "sha": "17cf0e1b5215b8dee9f40153bb6355dd260485cd",
+        "message": "Merge branch 'main' of https://github.com/kuchuksv/kteam into main",
+        "date": "2021-12-15T22:19:24+01:00"
+      },
+      {
+        "sha": "4d546edc589f9c4a45fb1407a0eaaf42049cfb2c",
+        "message": "'AZ', 'CRWD', 'BR', 'NET', 'ATUS', 'HOG'",
+        "date": "2021-12-15T22:17:29+01:00"
+      },
+      {
+        "sha": "6f659da102673dac47469e177ed084a0931d5bd5",
+        "message": "Fix UpdateOverview step",
+        "date": "2021-11-29T15:32:53+01:00"
+      },
+      {
+        "sha": "d50746c0e983df6f3e65c740571293ef6c33ee67",
+        "message": "Merge branch 'main' of https://github.com/kuchuksv/kteam into main",
+        "date": "2021-11-25T06:59:02+01:00"
+      },
+      {
+        "sha": "42c5c2c11b5637c3e64eabe459821ffa30a71bba",
+        "message": "Ignore datetime conversion issues if any",
+        "date": "2021-11-25T06:47:05+01:00"
+      },
+      {
+        "sha": "1280ac8ce438dd298549c489eea37897dbb2095e",
+        "message": "devero initial",
+        "date": "2021-11-08T22:27:26+01:00"
+      },
+      {
+        "sha": "3ca3237edc4f84f8f08b1589a291d8fb495870b3",
+        "message": "Users/roles",
+        "date": "2021-11-08T22:06:59+01:00"
+      },
+      {
+        "sha": "9b38d6cbdb513030d09a4572fff133db132fc087",
+        "message": "Handle the issue with empty time series",
+        "date": "2021-09-05T09:26:57+02:00"
+      },
+      {
+        "sha": "47752a8c24c44d02a7296098e9f45d9ef81d2dc3",
+        "message": "How to analyze stocks",
+        "date": "2021-09-01T06:13:12+02:00"
+      },
+      {
+        "sha": "997e4b8903fbf551d846b9b9f2bf1142a9524590",
+        "message": "Transfer users parameter",
+        "date": "2021-08-14T00:09:59+02:00"
+      },
+      {
+        "sha": "eac53eb55ee20e338abe9274b83d0f505d38970f",
+        "message": "Transfer users",
+        "date": "2021-08-13T23:46:48+02:00"
+      },
+      {
+        "sha": "e215740edfa4cf830ae372a4f514b07161e07eec",
+        "message": "Export schema only",
+        "date": "2021-08-12T07:05:51+02:00"
+      },
+      {
+        "sha": "5b8254724206cfe2fa672c996719d9714e1d4e2d",
+        "message": "Fixed transfer of DB",
+        "date": "2021-08-12T06:37:08+02:00"
+      },
+      {
+        "sha": "5a335c6fa4232d0d73247ecb99601a407facaef9",
+        "message": "Import DB done. WOrking on users export",
+        "date": "2021-08-10T07:43:02+02:00"
+      }
+    ],
+    "kuchuklink@gmail.com": [
+      {
+        "sha": "d8fc4640db3466f9e4d85bab919c79866ea8b648",
+        "message": "qs cache cleaner",
+        "date": "2022-10-14T01:36:30-07:00"
+      },
+      {
+        "sha": "431307aa505d617c84575c9bd67bf70f19fc837a",
+        "message": "cleaned",
+        "date": "2022-10-14T01:34:25-07:00"
+      },
+      {
+        "sha": "b79b99d3edb4b1542e29ae646f605327266b986e",
+        "message": "added Disney cs code",
+        "date": "2022-02-13T14:55:00-08:00"
+      },
+      {
+        "sha": "ee0adf11d90b555cfde84bf36f6dfc558e9d4762",
+        "message": "fixed kill -9 coomand",
+        "date": "2022-01-25T22:20:37-08:00"
+      },
+      {
+        "sha": "c752d404799475e05b9a7efe13c6a8d20d4f3dd3",
+        "message": "updates",
+        "date": "2021-11-30T18:12:55-08:00"
+      },
+      {
+        "sha": "8e04751568cfa6504b8a274d912f74a9ac47e93c",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-11-30T18:12:24-08:00"
+      },
+      {
+        "sha": "19876b38219e4fd9a4bf4784dee31fae661a1515",
+        "message": "updates",
+        "date": "2021-11-30T18:09:51-08:00"
+      },
+      {
+        "sha": "7c9acbd28dd1effc966e2b1c9955177c91e8a080",
+        "message": "new rundeck ec2",
+        "date": "2021-09-22T23:03:58-07:00"
+      },
+      {
+        "sha": "9f66dbd34a80e91369f9844ddeea9fd53c0c4eb2",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-09-22T23:03:13-07:00"
+      },
+      {
+        "sha": "3800db43d430e5ba4fa8babf099ad53eeda4db3b",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-09-08T20:58:55-07:00"
+      },
+      {
+        "sha": "2c177a1807419471a80ab160da949233d9ef0ebf",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-08-25T02:38:29-07:00"
+      },
+      {
+        "sha": "b1d77c39d24ba270bfa690d139e6cdbb47efc1e5",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-08-25T00:35:07-07:00"
+      },
+      {
+        "sha": "e9698d4a18e8c1e3ded0773ffb23980e7730f808",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-08-25T00:33:30-07:00"
+      },
+      {
+        "sha": "15e2814bc5daeaca3f1a9ed93eaf69e3880cf50d",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-08-12T15:50:54-07:00"
+      },
+      {
+        "sha": "f81786a461052bbb8a56cb8c83d3b1d6604c3277",
+        "message": "Print all numbers",
+        "date": "2021-08-10T08:37:11-07:00"
+      },
+      {
+        "sha": "00252ecab032c463f76d073549c377cf0ca6c98a",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-07-30T21:09:17-07:00"
+      },
+      {
+        "sha": "159e6cfd3e6410b9b1132729b6380aefdad4dfa5",
+        "message": "added: python ecs script",
+        "date": "2021-07-30T21:09:04-07:00"
+      },
+      {
+        "sha": "b00757334a8562a9f95d306f5c8dee4769038e18",
+        "message": "added: new stocks",
+        "date": "2021-07-27T09:23:14-07:00"
+      },
+      {
+        "sha": "a45b31625702db17a9065919f9eb4b4e37f1abba",
+        "message": "added SNDL",
+        "date": "2021-07-08T19:33:16-07:00"
+      },
+      {
+        "sha": "190fbda74b53afa987242b3fa148f99baf4461f3",
+        "message": "added stocks",
+        "date": "2021-06-28T15:53:46-07:00"
+      }
+    ],
+    "stanislav.kuchuk@fox.com": [
+      {
+        "sha": "770edea9ac79b6c173800bad7de7bc15140a2510",
+        "message": "fixed python code",
+        "date": "2021-06-25T19:23:50-07:00"
+      },
+      {
+        "sha": "2140f9eef3300119c16039343bb0ee77f8d35913",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-06-25T19:22:51-07:00"
+      },
+      {
+        "sha": "59a112dd8c55d5f90baea2a474974fb3cecb5dc6",
+        "message": "fixed python code",
+        "date": "2021-06-25T19:22:45-07:00"
+      },
+      {
+        "sha": "d8dee3dea786977127d7f0761a64d5ae6202f08c",
+        "message": "renamed: wsl",
+        "date": "2021-06-10T09:59:20-07:00"
+      },
+      {
+        "sha": "962be4a0c8aa4b3367396065febf6cbb55afb61b",
+        "message": "added: gcoud and git multi repo",
+        "date": "2021-06-10T02:22:29-07:00"
+      },
+      {
+        "sha": "ac53577daf3d1a7b552c02e85ef52bea5b50916d",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-06-09T01:42:25-07:00"
+      },
+      {
+        "sha": "94d7c091c1fb5c94890f6021f7db796e90d30dfd",
+        "message": "added: scripts, modified: install manual",
+        "date": "2021-06-09T01:42:20-07:00"
+      },
+      {
+        "sha": "d8fcc193763b2be1fb4a7f233e3df459c657195a",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-06-06T20:45:14-07:00"
+      },
+      {
+        "sha": "4965e0a86e7b3db0d13e9151de8f5ed7ceb7a0c0",
+        "message": "fixed: egress rules",
+        "date": "2021-06-06T10:18:28-07:00"
+      },
+      {
+        "sha": "474fba57c28cb0de4f5182330bfc89855f9dd257",
+        "message": "added: todo to env1",
+        "date": "2021-06-05T21:32:03-07:00"
+      },
+      {
+        "sha": "bd9a8ff6a8d4dba50aef52b5f79d909c439a9b19",
+        "message": "added: database",
+        "date": "2021-06-05T21:15:37-07:00"
+      },
+      {
+        "sha": "524cf6483e66303dc08def8b2818ea5e7d6e02ce",
+        "message": "added: env2 network-ec2-eip",
+        "date": "2021-06-05T04:55:04-07:00"
+      },
+      {
+        "sha": "7dafc6094485b23acbb080cefe5e1d2fb40c8dcd",
+        "message": "added: intraday data update",
+        "date": "2021-06-05T01:05:41-07:00"
+      },
+      {
+        "sha": "a60c0e857d12f430940189016159eb450634fa19",
+        "message": "stocks file + sql save",
+        "date": "2021-05-31T11:53:59-07:00"
+      },
+      {
+        "sha": "5c58baa5454f5d01dbddec4dd8e5c410ff44c8ca",
+        "message": "stocks file + sql save",
+        "date": "2021-05-31T11:53:33-07:00"
+      },
+      {
+        "sha": "af488babc530be3b3b85a8c3103d09fe71ab09d3",
+        "message": "Another improvement: stocks file, write to sql db",
+        "date": "2021-05-27T01:01:13-07:00"
+      },
+      {
+        "sha": "04c16a4dfaa62469584cf387cd3386a658fc1ab7",
+        "message": "added new cheatsheets",
+        "date": "2021-05-18T00:13:10-07:00"
+      },
+      {
+        "sha": "b3be16255daaec581eda8d64dffa079213074e49",
+        "message": "Merge branch 'main' of github.com.kt:kuchuksv/kteam into main",
+        "date": "2021-05-18T00:12:10-07:00"
+      },
+      {
+        "sha": "6caecd0f659e7bf1b0336c8a3b2f139e960875e8",
+        "message": "added new cheatsheets",
+        "date": "2021-05-18T00:11:59-07:00"
+      },
+      {
+        "sha": "d03cfadd30688fa1ebae8fab5b427d9d4b83e89b",
+        "message": "rearanged files",
+        "date": "2021-03-29T23:01:04-07:00"
+      }
+    ],
+    "57377467+kuchuksv@users.noreply.github.com": [
+      {
+        "sha": "33d69babc6216ad636b4b2fc57e2b7ea11ff2418",
+        "message": "Update README.md",
+        "date": "2020-12-27T21:58:35-08:00"
+      },
+      {
+        "sha": "2622fb41176073fe8f89d9766f268bb765217aa9",
+        "message": "Update README.md",
+        "date": "2020-12-27T21:58:08-08:00"
+      },
+      {
+        "sha": "3bb969231b8b127e6efebdbf8f7afdd0f4932d00",
+        "message": "Delete .terraform.lock.hcl",
+        "date": "2020-12-27T21:29:21-08:00"
+      },
+      {
+        "sha": "c04393675bb870c5b73cc8063e528ddd38a59f70",
+        "message": "Delete kubeconfig_eks-rnd-usw1-0",
+        "date": "2020-12-27T21:29:09-08:00"
+      },
+      {
+        "sha": "62f25784b326352b0e8fa74a7c2c82545a05f039",
+        "message": "Update README.md",
+        "date": "2020-12-27T21:20:37-08:00"
+      },
+      {
+        "sha": "13aea0b1579943c7ac53a1a5f1fc8fe21cc227b5",
+        "message": "Update README.md",
+        "date": "2020-12-27T21:20:20-08:00"
+      },
+      {
+        "sha": "b7d6988c66700d2e26d4aec1ebd3ac231c80a6bb",
+        "message": "Update README.md",
+        "date": "2020-12-27T21:20:03-08:00"
+      },
+      {
+        "sha": "2ecaf3bea4cc7a1665e2d3c8a080df28f312a10d",
+        "message": "Merge branch 'main' of https://github.com/kuchuksv/kteam into main",
+        "date": "2020-12-18T21:40:49-08:00"
+      },
+      {
+        "sha": "2685e9e211da7caef5a78c8aba8fb767241e8537",
+        "message": "Fixed: Release Com Outlook object",
+        "date": "2020-12-18T21:40:21-08:00"
+      },
+      {
+        "sha": "4829353d06a39400159e73eb68653e9fc9264ba4",
+        "message": "Create MTermRecalc",
+        "date": "2020-12-13T11:44:09-08:00"
+      },
+      {
+        "sha": "b9def86404aa21af3f198ae4164ef8e752792d2d",
+        "message": "Added LinqPadMterm +MonitorBots 1.7",
+        "date": "2020-12-13T11:40:22-08:00"
+      },
+      {
+        "sha": "3700874bbe92b81c4e6c78d2abd305f303d94f27",
+        "message": "Scripst fixed",
+        "date": "2020-12-02T00:01:20-08:00"
+      },
+      {
+        "sha": "a81517680d84bb040afbd3f7ed4de2dda3391345",
+        "message": "Update AutomateC1.5-FindTerminatedClasses.ps1",
+        "date": "2020-11-30T02:11:17-08:00"
+      },
+      {
+        "sha": "b05d8cb028aad9e961adab22814003316fe4e28c",
+        "message": "Create Classes",
+        "date": "2020-11-29T22:21:20-08:00"
+      },
+      {
+        "sha": "30554960180ada8136c4c29a0c2bd31d6061c5bb",
+        "message": "Create AutomateC1.5-FindTerminated.ps1",
+        "date": "2020-11-29T18:59:36-08:00"
+      },
+      {
+        "sha": "763a684f1dd60a4123a943052e1d7ac99ca0bbd7",
+        "message": "Merge branch 'main' of https://github.com/kuchuksv/kteam into main",
+        "date": "2020-11-29T17:47:09-08:00"
+      },
+      {
+        "sha": "3a2bc50a7387f754566c32bd9e90c0ee873b215c",
+        "message": "Init AutomateC1.4-SessionIDs",
+        "date": "2020-11-29T17:46:54-08:00"
+      },
+      {
+        "sha": "70f1a423c2a702c537f3a8bc312cae50c7920a93",
+        "message": "Init MailReportForwarding scpripts + BotMonitoring Scripts",
+        "date": "2020-11-28T14:27:38-08:00"
+      },
+      {
+        "sha": "30221ba7e8c99bc0aca67bbddec63730f58ce714",
+        "message": "Initial commit",
+        "date": "2020-10-22T00:51:31-07:00"
+      }
+    ],
+    "timur.rakhmatullin@mytona.com": [
+      {
+        "sha": "fe20cc7d59b8dfb27cad89dfd7af45cb00ed14cc",
+        "message": "feat: Week 2 May - Comprehensive Security hardening: RSA-JWT, RBAC Eval, Distributed Rate Limiting (Redis/Lua) and Security Audit",
+        "date": "2026-05-08T17:30:00-07:00"
+      },
+      {
+        "sha": "d7bfc6f0be11b0b05bf6055cc5b3033fef43cfed",
+        "message": "feat: Week 2 May - Implementation of Security Layer (OAuth2/JWT) and Distributed Rate Limiting",
+        "date": "2026-05-08T15:00:00-07:00"
+      },
+      {
+        "sha": "e20b7437d6bf719c34fe7653a24a4055e5ab0546",
+        "message": "feat: Week 1 May - Finalized Blockchain Integrity layer with Merkle Tree, Snapshotting engine, and Event Projections",
+        "date": "2026-05-01T16:00:00-07:00"
+      },
+      {
+        "sha": "7acc301d815ac6b59e29df45edee7c513f6cde34",
+        "message": "feat: Week 2 Feb - Enterprise REST API implementation, advanced JPA specifications, and extensive integration coverage",
+        "date": "2026-02-13T16:00:00-08:00"
+      },
+      {
+        "sha": "fec5577192a61530ae2169eb8141a47696987ed3",
+        "message": "feat: Week 2 Feb - REST API layer implementation, OpenAPI documentation, and integration testing",
+        "date": "2026-02-13T11:00:00-08:00"
+      },
+      {
+        "sha": "c47346e7f8769307127297501d03133cc088a877",
+        "message": "feat: Week 1 Feb - Passport processing engine, service implementation, and validation logic",
+        "date": "2026-02-06T11:00:00-08:00"
+      },
+      {
+        "sha": "13310498fe4086b5350bd503f710a1bfc1373a91",
+        "message": "feat: Week 1 Feb - Passport processing engine, DTO mapping and comprehensive unit testing",
+        "date": "2026-02-06T11:00:00-08:00"
+      },
+      {
+        "sha": "f60172b75dd49e6187797a3c99249d14adbf35f5",
+        "message": "feat: Week 1 Feb - Implementation of Passport Service and core business logic",
+        "date": "2026-02-06T11:00:00-08:00"
+      },
+      {
+        "sha": "12f1cdcd700055b54759f14b503c139535a03295",
+        "message": "feat: Week 4 Jan - Infrastructure setup, Docker environment and core persistence layer",
+        "date": "2026-01-30T11:00:00-08:00"
+      },
+      {
+        "sha": "3e438e07659ee2ef6392a9736f9d671b6cd0798a",
+        "message": "feat: Week 4 Jan - Domain infrastructure, audit layer and core schema migrations",
+        "date": "2026-01-30T11:00:00-08:00"
+      },
+      {
+        "sha": "efa862a8231cdee1388414096b2f362c61210c53",
+        "message": "feat: Week 4 Jan - Initial passport domain model and persistence layer",
+        "date": "2026-01-30T11:00:00-08:00"
+      },
+      {
+        "sha": "6e057b5ec11dbb4e5f9da9b6a287a463d1cebc08",
+        "message": "docs: Week 3 - OpenAPI specification and project module sync",
+        "date": "2026-01-23T23:24:37-08:00"
+      },
+      {
+        "sha": "1b5b37c82380defddd75191b75f54086d29fbffe",
+        "message": "feat: Week 3 - API layer expansion, MapStruct integration, Global Exception Handling, and Gateway logging",
+        "date": "2026-01-23T11:00:00-08:00"
+      },
+      {
+        "sha": "6cdf304f640d05baa2e796d50c85f07dd8cbfa4f",
+        "message": "feat: Week 3 - API Standardization, OpenAPI contracts, and Spring Cloud Gateway setup",
+        "date": "2026-01-23T11:00:00-08:00"
+      },
+      {
+        "sha": "4ed5f78f997292175bda73bacad0780b317da65a",
+        "message": "feat: Week 2 - Domain modeling, JPA entities with Hibernate Envers audit, and Liquibase migrations",
+        "date": "2026-01-16T11:00:00-08:00"
+      },
+      {
+        "sha": "5c93b3b1d742e785d8c9c288220a719042d8ab88",
+        "message": "arch: Week 1 - Detailed system architecture and financial integrity blueprints",
+        "date": "2026-01-09T11:00:00-08:00"
+      }
+    ],
+    "mail": [
+      {
+        "sha": "c4dd11d478d881d75a98ef2818a5113b74139c86",
+        "message": "add stocks",
+        "date": "2021-07-07T03:03:02+03:00"
+      },
+      {
+        "sha": "374c9b696c6514e48e765e9c6c34c41ef560a986",
+        "message": "added TTE in stock.txt",
+        "date": "2021-07-02T04:02:16+03:00"
+      },
+      {
+        "sha": "e0971f395f73eced466c7130c0d879752acbc2d8",
+        "message": "added var.py with variables",
+        "date": "2021-07-02T01:18:15+03:00"
+      },
+      {
+        "sha": "a728f4e41c83009c0982505eb3e3b86ee08bd122",
+        "message": "added configpremium.py",
+        "date": "2021-07-01T04:46:26+03:00"
+      },
+      {
+        "sha": "cb7fa2fb7bb2ed3a8a120d8cf747c009d573129e",
+        "message": "deleted TOT",
+        "date": "2021-06-30T02:02:31+03:00"
+      },
+      {
+        "sha": "19e37ec4bcce0d9a36277295a0d499e1aa52ffd6",
+        "message": "added stocks into ark.txt and buffet.txt",
+        "date": "2021-06-28T12:42:32+03:00"
+      },
+      {
+        "sha": "9dde701f05568c1f61041f9c0d951abece70c597",
+        "message": "Added cheatsheet python.md",
+        "date": "2021-06-24T12:58:52+03:00"
+      },
+      {
+        "sha": "572f0017843f60ed1b9351b17ceea4829922cd85",
+        "message": "count ec2",
+        "date": "2021-05-02T01:59:11+03:00"
+      },
+      {
+        "sha": "0ed6c41869c5765c76e463dc195a0db67d6b77e8",
+        "message": "added vpc+ec2+rds project folder",
+        "date": "2021-04-29T04:31:39+03:00"
+      },
+      {
+        "sha": "dd4c15cb88fe0711eb35aeedf266d6b2b6ca358b",
+        "message": "Added: script for install OpenVPN-server",
+        "date": "2021-03-12T04:34:26+03:00"
+      },
+      {
+        "sha": "1dc211665a8c410a01e325fd7b58d64926a72f84",
+        "message": "Added: Fixed Jenkin's README.MD",
+        "date": "2021-03-10T01:44:36+03:00"
+      },
+      {
+        "sha": "6cb8acc808572ca5017591ccddfe80e4ed2cc0ee",
+        "message": "Added: Jenkins deployment",
+        "date": "2021-03-10T01:31:04+03:00"
+      }
+    ],
+    "kuchuk.sv@gmail.com": [
+      {
+        "sha": "d87bc81cd5ba26894ded60f71c20c41eb89a4d94",
+        "message": "Added first version db migration script",
+        "date": "2021-08-05T21:25:39-07:00"
+      },
+      {
+        "sha": "63382307822810a8a4605f4f0867c0f4970d16b6",
+        "message": "fixed date parsing",
+        "date": "2021-06-28T15:08:51-07:00"
+      },
+      {
+        "sha": "e718ad84789b0f87089c588e9b35d514328cd197",
+        "message": "text",
+        "date": "2021-01-10T14:05:33-08:00"
+      },
+      {
+        "sha": "63c9b482e3945e3f13c769e6d238b42b9326bdf9",
+        "message": "update:",
+        "date": "2021-01-10T13:57:35-08:00"
+      },
+      {
+        "sha": "153b0f9ebe3d4b04335d5a09faf220a543f94d49",
+        "message": "Added: Deployment, Readme",
+        "date": "2021-01-05T20:43:13-08:00"
+      },
+      {
+        "sha": "6fb30a8d3eb003801ee7338404e86e453345cc6d",
+        "message": "Updated: all files",
+        "date": "2021-01-05T11:17:25-08:00"
+      },
+      {
+        "sha": "f9e55f1c7033e000346892a08ba2f622c503b0c6",
+        "message": "Added: echoapp, flaskapp, flaskapp-https",
+        "date": "2021-01-05T11:17:05-08:00"
+      },
+      {
+        "sha": "5be1f68044b04a25d99b449e2a3994d91f125139",
+        "message": "Fix: git files",
+        "date": "2020-12-27T21:28:33-08:00"
+      },
+      {
+        "sha": "fbb09bb0dd1faf16b94d48a4ff04f51e9dee7827",
+        "message": "Added: EKS-Standard, AWS Naming Paterns",
+        "date": "2020-12-27T21:05:18-08:00"
+      },
+      {
+        "sha": "7ceb4527fbcaf41de2f8eaacb4f8a9a77d82d85f",
+        "message": "Merge branch 'main' of github.com:kuchuksv/kteam into main",
+        "date": "2020-11-28T21:04:01-08:00"
+      },
+      {
+        "sha": "b837d1744144d36c804ee8d129acce6ed4899ce2",
+        "message": "DB files added",
+        "date": "2020-11-28T21:03:15-08:00"
+      }
+    ],
+    "inormis@users.noreply.github.com": [
+      {
+        "sha": "6d6630d8881d366d7dd9795e2b98a04c73e9b254",
+        "message": "Fixed the bug",
+        "date": "2022-02-17T02:23:34+01:00"
+      },
+      {
+        "sha": "8451b0c017bd2e646af8174b0304d11cb534b8e3",
+        "message": "Helex",
+        "date": "2022-02-17T02:16:04+01:00"
+      },
+      {
+        "sha": "8a11ba7f7db3ff47d3656e42baf3af59643795a9",
+        "message": "Create 2022.02.11 - Disney - most watched videos.txt",
+        "date": "2022-02-12T01:13:33+01:00"
+      },
+      {
+        "sha": "5f6a5f4b906c14487248da207b8fcbc734c049f2",
+        "message": "Create 2022.02.11 - count top N words in text.txt",
+        "date": "2022-02-12T01:09:09+01:00"
+      },
+      {
+        "sha": "981e7ebbd97a773eab599cff6415638ea598020a",
+        "message": "Added link to wsl article",
+        "date": "2021-11-09T23:04:56+01:00"
+      },
+      {
+        "sha": "b3235e9b98273ba9b85fae3487d210f6ef3ebf87",
+        "message": "Added wsl instructions to reset root pass",
+        "date": "2021-11-09T23:03:35+01:00"
+      },
+      {
+        "sha": "c14fdea522c1dbe7fb8a5ce86ee6c536938e2a9b",
+        "message": "Added job to update WeBull Positions",
+        "date": "2021-08-03T05:13:22+02:00"
+      },
+      {
+        "sha": "083c1cd49fca6f48ccf18204787c1450025a1707",
+        "message": "eval $(ssh-agent -s)",
+        "date": "2021-06-13T06:46:54+02:00"
+      },
+      {
+        "sha": "45114bea566a8a2d43c3e5a836bf0d284e3b8a5b",
+        "message": "Multiple SSH Keys settings for different github account",
+        "date": "2021-06-11T22:16:09+02:00"
+      },
+      {
+        "sha": "6608b14d8b77238db2012df2abd07cd06e48ced6",
+        "message": "Running Linux on Windows server instructions",
+        "date": "2021-06-08T11:16:33+02:00"
+      }
+    ],
+    "2king.arthur1@gmail.com": [
+      {
+        "sha": "70842a0c582ce249bd536d42d191ef45dc1ae4f6",
+        "message": "Added top-50 stock into dalio.txt",
+        "date": "2021-07-16T02:21:30+03:00"
+      },
+      {
+        "sha": "1810b3c7cb1633d7992467d458fe2f32f92d7359",
+        "message": "Added some stocks",
+        "date": "2021-07-16T01:22:46+03:00"
+      },
+      {
+        "sha": "767b8e25207003400670ca61149121bbcbcee0c6",
+        "message": "Added skipping wrong stocks into getOverview and getEarnings",
+        "date": "2021-07-14T05:02:21+03:00"
+      },
+      {
+        "sha": "afd0b1b77a9a5960200a2a1e74c98899daa897ce",
+        "message": "comment sessions",
+        "date": "2020-11-29T07:48:30+03:00"
+      }
+    ],
+    "akuciuk@greentube.com": [
+      {
+        "sha": "3572f24dd1b54333af4ef982a84b9c046e4f6db6",
+        "message": "Log file analyse",
+        "date": "2021-08-25T11:36:27+02:00"
+      },
+      {
+        "sha": "f104e6f7f8e9fd6a5006e2849bb81c6e2477cfa3",
+        "message": "Interview - iptask",
+        "date": "2021-08-25T09:33:19+02:00"
+      },
+      {
+        "sha": "2a67276917edfc4e967030921fd52c7b56d0db73",
+        "message": "Twilio register callbacks",
+        "date": "2021-08-10T06:07:15+02:00"
+      },
+      {
+        "sha": "aab4388b1711672d2b6c56c0e2f672cae74892aa",
+        "message": "export_import_mysql.py - supported cli args",
+        "date": "2021-08-06T16:37:44+02:00"
+      }
+    ],
+    "": [
+      {
+        "sha": "f2ca15ffc56366c764af329a6a31fc7d3a608281",
+        "message": "added rundeck ssh cheatsheet",
+        "date": "2021-09-10T05:24:28+03:00"
+      },
+      {
+        "sha": "9fe9b6bff6dadbd3ada156efb3b748231a69b26c",
+        "message": "Added rundeck cheatsheet",
+        "date": "2021-09-08T04:35:34+03:00"
+      },
+      {
+        "sha": "5b357c20daafc10b504b891a6cde61642d46e407",
+        "message": "add rundeck e-mail notification cheatsheet",
+        "date": "2021-09-02T23:13:44+03:00"
+      }
+    ],
+    "skuch@dolbyio.com": [
+      {
+        "sha": "8e05666a6a21831b3be8a5d1b5b33e07d9a8b892",
+        "message": "Merge branch 'main' of github.com:kuchuksv/kteam into main",
+        "date": "2020-12-17T16:31:34-08:00"
+      },
+      {
+        "sha": "78c4e5ea57f10b52631a01dccc8f6a84c0b911d3",
+        "message": "Added: K8s troubleshooting",
+        "date": "2020-12-17T16:31:05-08:00"
+      }
+    ],
+    "none": [
+      {
+        "sha": "c23647d60ffa04fc9b6bfd3331ca631659ea3c25",
+        "message": "Added rundeck's notification",
+        "date": "2021-10-01T05:47:11+03:00"
+      }
+    ],
+    "root@EC2AMAZ-EG2349J.localdomain": [
+      {
+        "sha": "8779891eecbc9d2c615dfd278c726990ea9a7e14",
+        "message": "Stock env1 terraform file",
+        "date": "2021-06-05T08:07:30+00:00"
+      }
+    ]
+  }
+}

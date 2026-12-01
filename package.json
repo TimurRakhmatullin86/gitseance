@@ -23,5 +23,6 @@
     "node": ">=20"
   },
   "author": "Timur Rakhmatullin",
-  "license": "MIT"
+  "license": "MIT",
+  "packageManager": "npm@11.19.0"
 }
